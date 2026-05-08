@@ -1,0 +1,278 @@
+{
+  "title": "Test Plan #8 — End-of-Pour Vibration Timing (1-Minute Only)",
+  "type": "Test Plan",
+  "department": "Manufacturing ",
+  "group": "Interior Skin 5 Injection Mold ",
+  "description": "Tests whether limiting vibration to exactly 1 minute at the end of the pour — rather than vibrating throughout — reduces air bubbles while preventing fine sand (SRI #80) from migrating to the mold face. Prior tests showed that extended vibration eliminated bubbles but caused sand to settle on the front surface. This test isolates vibration timing as the single variable.",
+  "test_number": 8,
+  "order": null,
+  "company_id": "699bc3c65ff184d7ed8449e5",
+  "materials": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Hypothesis",
+      "description": "Defines the single variable under investigation: vibration timing. Documents what prior tests revealed, what change is being made, and what outcome is expected.",
+      "input_type": null,
+      "data_capture": false,
+      "image_urls": [],
+      "caution": null,
+      "measurements": [],
+      "substeps": [
+        {
+          "substep_number": 1,
+          "title": "What We Learned",
+          "description": "Extended vibration during and after the pour effectively eliminated air bubbles in the mix. However, prolonged vibration also caused the fine sand aggregate (SRI #80) to migrate downward and concentrate on the mold face/front surface, producing an undesirable surface condition.",
+          "input_type": null,
+          "data_capture": false,
+          "image_urls": [],
+          "caution": null,
+          "measurements": []
+        },
+        {
+          "substep_number": 2,
+          "title": "What We Are Testing",
+          "description": "Apply NO vibration during the pour itself. Allow the material to settle naturally. Then start vibration only at the END of the pour and run it for exactly 1 minute, then stop completely.",
+          "input_type": null,
+          "data_capture": false,
+          "image_urls": [],
+          "caution": null,
+          "measurements": []
+        },
+        {
+          "substep_number": 3,
+          "title": "Expected Outcome",
+          "description": "The brief 1-minute vibration window at the end of the pour should be sufficient to dislodge and release trapped air bubbles, while the short duration prevents enough time for the SRI #80 fine sand to fully migrate to and settle on the mold face. Result: reduced voids AND sand remaining distributed throughout the part cross-section.",
+          "input_type": null,
+          "data_capture": false,
+          "image_urls": [],
+          "caution": null,
+          "measurements": []
+        }
+      ]
+    },
+    {
+      "step_number": 2,
+      "title": "Recipe and Mix",
+      "description": "Record all actual ingredient weights, temperatures, and mix timing during this pour. All target quantities are pre-filled; capture the actual measured values.",
+      "input_type": null,
+      "data_capture": true,
+      "image_urls": [],
+      "caution": null,
+      "measurements": [],
+      "substeps": [
+        {
+          "substep_number": 1,
+          "title": "Ingredients",
+          "description": "Weigh and record each ingredient. Pre-filled values are targets — capture actual weights at time of pour.",
+          "input_type": "measurements",
+          "data_capture": true,
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "MKP", "amount": "14504", "unit": "g" },
+            { "material": "MgO", "amount": "12809", "unit": "g" },
+            { "material": "Boric Acid", "amount": "896", "unit": "g" },
+            { "material": "Metakaolin", "amount": "2465", "unit": "g" },
+            { "material": "Basalt Fiber", "amount": "90", "unit": "g" },
+            { "material": "SRI #80", "amount": "3563", "unit": "g" },
+            { "material": "Water Glass", "amount": "896", "unit": "g" },
+            { "material": "Foam", "amount": "127", "unit": "g" },
+            { "material": "Water", "amount": "9.85", "unit": "kg" }
+          ]
+        },
+        {
+          "substep_number": 2,
+          "title": "Temperatures",
+          "description": "Record water temperature before mixing, dry mix temperature before combining, and final mix temperature immediately at pour.",
+          "input_type": "measurements",
+          "data_capture": true,
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Water temp at start", "amount": "", "unit": "°C" },
+            { "material": "Dry mix temp before combining", "amount": "", "unit": "°C" },
+            { "material": "Final mix temp at pour", "amount": "", "unit": "°C" }
+          ]
+        },
+        {
+          "substep_number": 3,
+          "title": "Mix Timing",
+          "description": "Record actual duration of each mix stage. Standard sequence: (1) Dry mix all dry components — target 1 min; (2) Liquid mix: Foam + Water separately — target 1 min; (3) Combine liquid into dry — target 2 min; (4) Add Water Glass and mix — target 2 min.",
+          "input_type": "time",
+          "data_capture": true,
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Dry mix duration", "amount": "", "unit": "min:sec" },
+            { "material": "Liquid mix duration", "amount": "", "unit": "min:sec" },
+            { "material": "Combined mix duration", "amount": "", "unit": "min:sec" },
+            { "material": "Water glass mix duration", "amount": "", "unit": "min:sec" }
+          ]
+        }
+      ]
+    },
+    {
+      "step_number": 3,
+      "title": "Pour Procedure",
+      "description": "Inject the mix and apply vibration only at the end of the pour for exactly 1 minute. No vibration during injection.",
+      "input_type": null,
+      "data_capture": true,
+      "image_urls": [],
+      "caution": "Do NOT start the vibrator during injection. Vibration begins only after the mold is fully filled. Run vibrator for exactly 1 minute, then stop. Do not extend vibration time under any circumstances — duration is the variable being tested.",
+      "measurements": [],
+      "substeps": [
+        {
+          "substep_number": 1,
+          "title": "Inject Mix into Mold",
+          "description": "Inject the mixed material into the mold using the standard injection pump. Fill the mold completely. Note any resistance changes during injection.",
+          "input_type": null,
+          "data_capture": false,
+          "image_urls": [],
+          "caution": null,
+          "measurements": []
+        },
+        {
+          "substep_number": 2,
+          "title": "No Vibration During Pour — Allow Material to Settle",
+          "description": "After injection is complete, do not activate the vibrator. Allow the material to settle naturally for a brief moment before starting the timed vibration window.",
+          "input_type": null,
+          "data_capture": false,
+          "image_urls": [],
+          "caution": "Do not vibrate during or immediately after injection. Wait until the mold is fully filled before starting the timer.",
+          "measurements": []
+        },
+        {
+          "substep_number": 3,
+          "title": "Start Vibration at End of Pour — Run Exactly 1 Minute, Then Stop",
+          "description": "Once the mold is fully filled and material has settled, start the vibrator. Run for exactly 1 minute (60 seconds). Stop immediately at 1 minute — do not continue. Record the time vibration started (elapsed time after pour completion) and confirm duration.",
+          "input_type": "measurements",
+          "data_capture": true,
+          "image_urls": [],
+          "caution": "Vibration duration is the critical variable. Stop at exactly 1 minute regardless of surface appearance.",
+          "measurements": [
+            { "material": "Injection pressure", "amount": "", "unit": "Low/Med/High" },
+            { "material": "Time vibration started (after pour complete)", "amount": "", "unit": "min:sec" },
+            { "material": "Vibration duration", "amount": "", "unit": "min:sec" }
+          ]
+        }
+      ]
+    },
+    {
+      "step_number": 4,
+      "title": "Demold",
+      "description": "Allow the part to cure, then demold and perform an initial visual inspection.",
+      "input_type": null,
+      "data_capture": true,
+      "image_urls": [],
+      "caution": null,
+      "measurements": [],
+      "substeps": [
+        {
+          "substep_number": 1,
+          "title": "Record Demold Time",
+          "description": "Record the elapsed time from end of pour to demold.",
+          "input_type": "measurements",
+          "data_capture": true,
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Time from pour to demold", "amount": "", "unit": "hrs:min" }
+          ]
+        },
+        {
+          "substep_number": 2,
+          "title": "Initial Visual Inspection Before Full Demold",
+          "description": "Before fully removing the part from the mold, perform an initial visual inspection of any exposed surfaces. Note visible surface conditions, any cracking, separation, or anomalies. Photograph before and during demold.",
+          "input_type": null,
+          "data_capture": false,
+          "image_urls": [],
+          "caution": null,
+          "measurements": []
+        }
+      ]
+    },
+    {
+      "step_number": 5,
+      "title": "Results",
+      "description": "After demolding, inspect and document the part using the criteria below. Photograph all findings. Compare directly to prior tests where vibration was extended.",
+      "input_type": null,
+      "data_capture": true,
+      "image_urls": [],
+      "caution": null,
+      "measurements": [],
+      "substeps": [
+        {
+          "substep_number": 1,
+          "title": "Bubbles / Voids",
+          "description": "Inspect all visible surfaces and any cross-sections for air bubbles or voids. Record presence, estimated count, and location.",
+          "input_type": "measurements",
+          "data_capture": true,
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Bubbles / voids present", "amount": "", "unit": "yes/no" },
+            { "material": "Count estimate", "amount": "", "unit": "" },
+            { "material": "Location of bubbles / voids", "amount": "", "unit": "" }
+          ]
+        },
+        {
+          "substep_number": 2,
+          "title": "Sand Distribution",
+          "description": "Inspect the mold face / front surface for fine sand concentration. Determine whether SRI #80 migrated to the face or remained distributed throughout.",
+          "input_type": "measurements",
+          "data_capture": true,
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Sand visible on face", "amount": "", "unit": "yes/no" },
+            { "material": "Description of sand distribution", "amount": "", "unit": "" }
+          ]
+        },
+        {
+          "substep_number": 3,
+          "title": "Part Thickness at 5 Points",
+          "description": "Measure thickness at center and all four corners using calipers.",
+          "input_type": "measurements",
+          "data_capture": true,
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Center", "amount": "", "unit": "mm" },
+            { "material": "Corner 1 (Top Left)", "amount": "", "unit": "mm" },
+            { "material": "Corner 2 (Top Right)", "amount": "", "unit": "mm" },
+            { "material": "Corner 3 (Bottom Left)", "amount": "", "unit": "mm" },
+            { "material": "Corner 4 (Bottom Right)", "amount": "", "unit": "mm" }
+          ]
+        },
+        {
+          "substep_number": 4,
+          "title": "Surface Finish",
+          "description": "Rate the quality of both the front face and back surface. 1 = very poor, 5 = excellent. Include any descriptive notes.",
+          "input_type": "measurements",
+          "data_capture": true,
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Front face quality", "amount": "", "unit": "1-5" },
+            { "material": "Back quality", "amount": "", "unit": "1-5" },
+            { "material": "Surface finish notes", "amount": "", "unit": "" }
+          ]
+        },
+        {
+          "substep_number": 5,
+          "title": "Overall Assessment vs Previous Tests",
+          "description": "Compare this result to previous tests where vibration was applied for longer durations. Rate whether the 1-minute end-of-pour vibration was better, same, or worse for each key outcome.",
+          "input_type": "measurements",
+          "data_capture": true,
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Bubbles — vs previous tests", "amount": "", "unit": "better/same/worse" },
+            { "material": "Sand on face — vs previous tests", "amount": "", "unit": "better/same/worse" }
+          ]
+        }
+      ]
+    }
+  ]
+}

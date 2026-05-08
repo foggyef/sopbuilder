@@ -1,0 +1,294 @@
+{
+  "title": "Test #10 — Intermittent Vibration (3x 15-Second Bursts)",
+  "type": "Test Plan",
+  "department": "Manufacturing ",
+  "group": "Interior Skin 5 Injection Mold ",
+  "description": "Redo of vibration test after Tests #7 and #8 both caused sand to migrate to the mold face. Tests whether 3 short 15-second vibration bursts spaced 30 seconds apart can eliminate bubbles without driving SRI #80 fine sand to the face.",
+  "test_number": 10,
+  "order": null,
+  "company_id": "699bc3c65ff184d7ed8449e5",
+  "materials": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Hypothesis",
+      "description": "Define the hypothesis for Test #10 before beginning the procedure.",
+      "input_type": null,
+      "image_urls": [],
+      "caution": null,
+      "measurements": [],
+      "data_capture": false,
+      "substeps": [
+        {
+          "substep_number": 1,
+          "title": "Background",
+          "description": "Tests #7 and #8 applied continuous vibration and caused SRI #80 fine sand to migrate to the mold face. This test uses three 15-second bursts spaced 30 seconds apart to reduce that migration while still eliminating air bubbles.",
+          "input_type": null,
+          "image_urls": [],
+          "caution": null,
+          "measurements": [],
+          "data_capture": false
+        },
+        {
+          "substep_number": 2,
+          "title": "Expected Outcome",
+          "description": "Short intermittent bursts will allow bubbles to rise and escape without imparting enough sustained energy to drive fine sand particles toward the mold face.",
+          "input_type": null,
+          "image_urls": [],
+          "caution": null,
+          "measurements": [],
+          "data_capture": false
+        },
+        {
+          "substep_number": 3,
+          "title": "Success Criteria",
+          "description": "The test is considered successful if bubble count is reduced compared to a no-vibration baseline AND sand-on-face severity is equal to or less than that observed in Tests #7 and #8.",
+          "input_type": null,
+          "image_urls": [],
+          "caution": null,
+          "measurements": [],
+          "data_capture": false
+        }
+      ]
+    },
+    {
+      "step_number": 2,
+      "title": "Recipe",
+      "description": "Record all batch ingredients, temperatures, and mix timing before and during the pour.",
+      "input_type": null,
+      "image_urls": [],
+      "caution": null,
+      "measurements": [],
+      "data_capture": true,
+      "substeps": [
+        {
+          "substep_number": 1,
+          "title": "Ingredients",
+          "description": "Weigh and record each ingredient used in this batch.",
+          "input_type": "measurements",
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "MKP", "amount": "14504", "unit": "g" },
+            { "material": "MgO", "amount": "12809", "unit": "g" },
+            { "material": "Boric Acid", "amount": "896", "unit": "g" },
+            { "material": "Metakaolin", "amount": "2465", "unit": "g" },
+            { "material": "Basalt Fiber", "amount": "90", "unit": "g" },
+            { "material": "SRI #80", "amount": "3563", "unit": "g" },
+            { "material": "Water Glass", "amount": "896", "unit": "g" },
+            { "material": "Foam", "amount": "127", "unit": "g" },
+            { "material": "Water", "amount": "9.85", "unit": "kg" }
+          ],
+          "data_capture": true
+        },
+        {
+          "substep_number": 2,
+          "title": "Temperatures",
+          "description": "Record water, dry mix, and final pour temperatures.",
+          "input_type": "measurements",
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Water Temperature", "amount": "", "unit": "°C" },
+            { "material": "Dry Mix Temperature", "amount": "", "unit": "°C" },
+            { "material": "Final Pour Temperature", "amount": "", "unit": "°C" }
+          ],
+          "data_capture": true
+        },
+        {
+          "substep_number": 3,
+          "title": "Mix Timing",
+          "description": "Record the duration of each mixing phase.",
+          "input_type": "time",
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Dry mix duration", "amount": "", "unit": "min:sec" },
+            { "material": "Liquid mix duration", "amount": "", "unit": "min:sec" },
+            { "material": "Combined mix duration", "amount": "", "unit": "min:sec" },
+            { "material": "Water glass mix duration", "amount": "", "unit": "min:sec" }
+          ],
+          "data_capture": true
+        }
+      ]
+    },
+    {
+      "step_number": 3,
+      "title": "Pour Procedure",
+      "description": "Inject the mix into the mold and apply three 15-second vibration bursts spaced 30 seconds apart.",
+      "input_type": null,
+      "image_urls": [],
+      "caution": "Apply vibration in 15-second bursts only. Wait 30 seconds between each burst. Do not apply continuous vibration — this was the cause of sand migration in Tests #7 and #8.",
+      "measurements": [],
+      "data_capture": true,
+      "substeps": [
+        {
+          "substep_number": 1,
+          "title": "Inject Mix",
+          "description": "Inject the mixed material into the mold cavity. Ensure consistent fill rate and avoid air pockets during injection.",
+          "input_type": null,
+          "image_urls": [],
+          "caution": null,
+          "measurements": [],
+          "data_capture": false
+        },
+        {
+          "substep_number": 2,
+          "title": "Burst 1",
+          "description": "Apply the first 15-second vibration burst immediately after injection is complete. Record the start time.",
+          "input_type": "measurements",
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Burst 1 start time", "amount": "", "unit": "hrs:min:sec" }
+          ],
+          "data_capture": true
+        },
+        {
+          "substep_number": 3,
+          "title": "Burst 2",
+          "description": "Wait 30 seconds after Burst 1 ends, then apply the second 15-second vibration burst. Record the start time.",
+          "input_type": "measurements",
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Burst 2 start time", "amount": "", "unit": "hrs:min:sec" }
+          ],
+          "data_capture": true
+        },
+        {
+          "substep_number": 4,
+          "title": "Burst 3",
+          "description": "Wait 30 seconds after Burst 2 ends, then apply the third 15-second vibration burst. Record the start time.",
+          "input_type": "measurements",
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Burst 3 start time", "amount": "", "unit": "hrs:min:sec" }
+          ],
+          "data_capture": true
+        }
+      ]
+    },
+    {
+      "step_number": 4,
+      "title": "Demold",
+      "description": "Remove the cured part from the mold and perform initial inspection.",
+      "input_type": null,
+      "image_urls": [],
+      "caution": null,
+      "measurements": [],
+      "data_capture": true,
+      "substeps": [
+        {
+          "substep_number": 1,
+          "title": "Demold Time",
+          "description": "Record the time at which the part is demolded.",
+          "input_type": "measurements",
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Demold time", "amount": "", "unit": "hrs:min" }
+          ],
+          "data_capture": true
+        },
+        {
+          "substep_number": 2,
+          "title": "Initial Inspection",
+          "description": "Visually inspect the part immediately after demolding. Note any obvious defects, surface anomalies, or structural concerns before proceeding to detailed results capture.",
+          "input_type": null,
+          "image_urls": [],
+          "caution": null,
+          "measurements": [],
+          "data_capture": false
+        }
+      ]
+    },
+    {
+      "step_number": 5,
+      "title": "Results",
+      "description": "Capture all quantitative and qualitative results from this test panel.",
+      "input_type": null,
+      "image_urls": [],
+      "caution": null,
+      "measurements": [],
+      "data_capture": true,
+      "substeps": [
+        {
+          "substep_number": 1,
+          "title": "Bubbles",
+          "description": "Inspect the part surface for air bubbles and record findings.",
+          "input_type": "measurements",
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Bubbles present", "amount": "", "unit": "yes/no" },
+            { "material": "Count estimate", "amount": "", "unit": "" },
+            { "material": "Location", "amount": "", "unit": "" }
+          ],
+          "data_capture": true
+        },
+        {
+          "substep_number": 2,
+          "title": "Sand on Face",
+          "description": "Inspect the mold face for sand migration and record severity.",
+          "input_type": "measurements",
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Sand on face", "amount": "", "unit": "yes/no" },
+            { "material": "Severity (none/light/heavy)", "amount": "", "unit": "" },
+            { "material": "Description", "amount": "", "unit": "" }
+          ],
+          "data_capture": true
+        },
+        {
+          "substep_number": 3,
+          "title": "Thickness",
+          "description": "Measure part thickness at five locations: center, top-left, top-right, bottom-left, bottom-right.",
+          "input_type": "measurements",
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Center", "amount": "", "unit": "mm" },
+            { "material": "TL", "amount": "", "unit": "mm" },
+            { "material": "TR", "amount": "", "unit": "mm" },
+            { "material": "BL", "amount": "", "unit": "mm" },
+            { "material": "BR", "amount": "", "unit": "mm" }
+          ],
+          "data_capture": true
+        },
+        {
+          "substep_number": 4,
+          "title": "Surface Finish",
+          "description": "Rate the surface finish of the front and back faces on a 1–5 scale and add any notes.",
+          "input_type": "measurements",
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Front rating", "amount": "", "unit": "1-5" },
+            { "material": "Back rating", "amount": "", "unit": "1-5" },
+            { "material": "Notes", "amount": "", "unit": "" }
+          ],
+          "data_capture": true
+        },
+        {
+          "substep_number": 5,
+          "title": "Verdict",
+          "description": "Compare results against Tests #7 and #8 and record the overall verdict for Test #10.",
+          "input_type": "measurements",
+          "image_urls": [],
+          "caution": null,
+          "measurements": [
+            { "material": "Bubbles vs Test #7", "amount": "", "unit": "better/same/worse" },
+            { "material": "Bubbles vs Test #8", "amount": "", "unit": "better/same/worse" },
+            { "material": "Sand on face vs Test #7", "amount": "", "unit": "better/same/worse" },
+            { "material": "Sand on face vs Test #8", "amount": "", "unit": "better/same/worse" },
+            { "material": "Overall verdict", "amount": "", "unit": "" }
+          ],
+          "data_capture": true
+        }
+      ]
+    }
+  ]
+}
